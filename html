@@ -781,25 +781,25 @@
 <body>
     <!-- Navigation -->
     <nav class="navbar">
-        <a href="#home" class="logo">
+        <a href="#" onclick="showPage('home')" class="logo">
             <i class="fas fa-camera-retro"></i>
             PHOTO HUB
         </a>
         <div class="nav-links">
-            <a href="#home" class="active">
+            <a href="#" onclick="showPage('home')" class="active" id="navHome">
                 <i class="fas fa-home"></i> Home
             </a>
-            <a href="#gallery">
+            <a href="#" onclick="showPage('gallery')" id="navGallery">
                 <i class="fas fa-images"></i> Gallery
             </a>
-            <a href="#upload">
+            <a href="#" onclick="showPage('upload')" id="navUpload">
                 <i class="fas fa-cloud-upload-alt"></i> Upload
             </a>
-            <a href="#about">
+            <a href="#" onclick="showPage('about')" id="navAbout">
                 <i class="fas fa-info-circle"></i> About
             </a>
         </div>
-        <a href="#upload" class="upload-btn">
+        <a href="#" onclick="showPage('upload')" class="upload-btn">
             <i class="fas fa-upload"></i> Share Photo
         </a>
     </nav>
@@ -812,10 +812,10 @@
                 <h1>Share Your World Through Photos</h1>
                 <p>Photo Hub is a free platform where anyone can upload and share photos with the world. Join thousands of users sharing their moments every day.</p>
                 <div class="cta-buttons">
-                    <a href="#upload" class="btn btn-primary">
+                    <a href="#" onclick="showPage('upload')" class="btn btn-primary">
                         <i class="fas fa-cloud-upload-alt"></i> Upload Photo
                     </a>
-                    <a href="#gallery" class="btn btn-secondary">
+                    <a href="#" onclick="showPage('gallery')" class="btn btn-secondary">
                         <i class="fas fa-images"></i> Explore Gallery
                     </a>
                 </div>
@@ -852,15 +852,15 @@
                 <h2 class="section-title">Photo Hub in Numbers</h2>
                 <div class="stats">
                     <div class="stat-item">
-                        <h3 id="totalPhotos">12,847</h3>
+                        <h3 id="totalPhotos">0</h3>
                         <p>Photos Shared</p>
                     </div>
                     <div class="stat-item">
-                        <h3 id="totalLikes">289,415</h3>
+                        <h3 id="totalLikes">0</h3>
                         <p>Total Likes</p>
                     </div>
                     <div class="stat-item">
-                        <h3 id="todayUploads">127</h3>
+                        <h3 id="todayUploads">0</h3>
                         <p>Uploaded Today</p>
                     </div>
                     <div class="stat-item">
@@ -884,7 +884,7 @@
                         <!-- Photos will load here -->
                     </div>
                     <div class="text-center mt-40">
-                        <a href="#gallery" class="btn btn-primary">
+                        <a href="#" onclick="showPage('gallery')" class="btn btn-primary">
                             <i class="fas fa-images"></i> View All Photos
                         </a>
                     </div>
@@ -921,7 +921,7 @@
                 </div>
                 
                 <div class="text-center mt-40">
-                    <button id="loadMoreBtn" class="btn btn-primary" onclick="loadMorePhotos()">
+                    <button id="loadMoreBtn" class="btn btn-primary hidden" onclick="loadMorePhotos()">
                         <i class="fas fa-sync-alt"></i> Load More Photos
                     </button>
                 </div>
@@ -995,7 +995,7 @@
                 </div>
                 
                 <div class="text-center">
-                    <button id="submitBtn" class="btn btn-primary" style="padding: 20px 60px; font-size: 1.3rem;">
+                    <button id="submitBtn" class="btn btn-primary" style="padding: 20px 60px; font-size: 1.3rem;" onclick="uploadPhotos()">
                         <i class="fas fa-paper-plane"></i> Publish Photo
                     </button>
                 </div>
@@ -1042,13 +1042,13 @@
                         <li><i class="fas fa-question"></i> <strong>Is it really free?</strong> Yes, completely free forever!</li>
                         <li><i class="fas fa-question"></i> <strong>Do I need to register?</strong> No, just upload and share!</li>
                         <li><i class="fas fa-question"></i> <strong>Who can see my photos?</strong> Everyone - it's public!</li>
-                        <li><i class="fas fa-question"></i> <strong>How long are photos stored?</strong> Permanently (in this demo, until page refresh)</li>
-                        <li><i class="fas fa-question"></i> <strong>Can I delete my photos?</strong> In real version, yes. This is a demo.</li>
+                        <li><i class="fas fa-question"></i> <strong>How long are photos stored?</strong> In browser memory (until page refresh)</li>
+                        <li><i class="fas fa-question"></i> <strong>Can I delete my photos?</strong> Refresh the page to clear all photos</li>
                     </ul>
                 </div>
                 
                 <div class="text-center mt-40 mb-40">
-                    <a href="#upload" class="btn btn-primary" style="padding: 20px 50px; font-size: 1.3rem;">
+                    <a href="#" onclick="showPage('upload')" class="btn btn-primary" style="padding: 20px 50px; font-size: 1.3rem;">
                         <i class="fas fa-upload"></i> Start Uploading Now
                     </a>
                 </div>
@@ -1074,10 +1074,10 @@
                 <div class="footer-section">
                     <h3><i class="fas fa-link"></i> Quick Links</h3>
                     <ul class="footer-links">
-                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
-                        <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
-                        <li><a href="#upload"><i class="fas fa-chevron-right"></i> Upload</a></li>
-                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+                        <li><a href="#" onclick="showPage('home')"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#" onclick="showPage('gallery')"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        <li><a href="#" onclick="showPage('upload')"><i class="fas fa-chevron-right"></i> Upload</a></li>
+                        <li><a href="#" onclick="showPage('about')"><i class="fas fa-chevron-right"></i> About</a></li>
                     </ul>
                 </div>
                 
@@ -1092,5 +1092,362 @@
             </div>
             
             <div class="copyright">
-                <p>© 2023 Photo Hub. Made with <i class="fas fa-heart" style="color: #ff4757;"></i> for the photography community.</p>
-                <p style="margin-top: 15px; font-size: 0.9rem;">This is a demo. Photos are stored in browser memory
+                <p>© 2024 Photo Hub. Made with <i class="fas fa-heart" style="color: #ff4757;"></i> for the photography community.</p>
+                <p style="margin-top: 15px; font-size: 0.9rem;">This is a demo. Photos are stored in browser memory until page refresh.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Global variables
+        let selectedFiles = [];
+        let allPhotos = [];
+        let currentFilter = 'all';
+        let currentSearchTerm = '';
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadPhotosFromStorage();
+            displayRecentPhotos();
+            displayGalleryPhotos();
+            updateStats();
+            setupEventListeners();
+        });
+
+        // Setup event listeners
+        function setupEventListeners() {
+            const uploadArea = document.getElementById('uploadArea');
+            const fileInput = document.getElementById('fileInput');
+
+            // Click to upload
+            uploadArea.addEventListener('click', () => fileInput.click());
+
+            // Drag and drop
+            uploadArea.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                uploadArea.style.borderColor = 'var(--secondary)';
+                uploadArea.style.background = '#f0ebff';
+            });
+
+            uploadArea.addEventListener('dragleave', () => {
+                uploadArea.style.borderColor = 'var(--primary)';
+                uploadArea.style.background = '#f9f7ff';
+            });
+
+            uploadArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                uploadArea.style.borderColor = 'var(--primary)';
+                uploadArea.style.background = '#f9f7ff';
+                
+                const files = Array.from(e.dataTransfer.files).filter(file => file.type.startsWith('image/'));
+                handleFiles(files);
+            });
+
+            // File input change
+            fileInput.addEventListener('change', (e) => {
+                const files = Array.from(e.target.files);
+                handleFiles(files);
+            });
+
+            // Search on Enter key
+            document.getElementById('homeSearch').addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') searchPhotos();
+            });
+
+            document.getElementById('gallerySearch').addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') searchGallery();
+            });
+        }
+
+        // Handle file selection
+        function handleFiles(files) {
+            if (files.length + selectedFiles.length > 10) {
+                showMessage('Maximum 10 photos allowed per upload!', 'error');
+                return;
+            }
+
+            files.forEach(file => {
+                if (file.size > 10 * 1024 * 1024) {
+                    showMessage(`File ${file.name} is too large (max 10MB)`, 'error');
+                    return;
+                }
+
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    selectedFiles.push({
+                        file: file,
+                        dataUrl: e.target.result
+                    });
+                    displayPreview();
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        // Display preview of selected files
+        function displayPreview() {
+            const container = document.getElementById('previewContainer');
+            container.innerHTML = '';
+
+            selectedFiles.forEach((fileObj, index) => {
+                const previewItem = document.createElement('div');
+                previewItem.className = 'preview-item';
+                previewItem.innerHTML = `
+                    <img src="${fileObj.dataUrl}" alt="Preview">
+                    <button class="remove-btn" onclick="removeFile(${index})">
+                        <i class="fas fa-times"></i>
+                    </button>
+                `;
+                container.appendChild(previewItem);
+            });
+        }
+
+        // Remove file from selection
+        function removeFile(index) {
+            selectedFiles.splice(index, 1);
+            displayPreview();
+        }
+
+        // Upload photos
+        function uploadPhotos() {
+            const title = document.getElementById('photoTitle').value.trim();
+            const description = document.getElementById('photoDescription').value.trim();
+            const category = document.getElementById('photoCategory').value;
+
+            if (!title) {
+                showMessage('Please enter a photo title!', 'error');
+                return;
+            }
+
+            if (selectedFiles.length === 0) {
+                showMessage('Please select at least one photo!', 'error');
+                return;
+            }
+
+            const submitBtn = document.getElementById('submitBtn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner loading"></i> Uploading...';
+
+            // Simulate upload delay
+            setTimeout(() => {
+                selectedFiles.forEach(fileObj => {
+                    const photo = {
+                        id: Date.now() + Math.random(),
+                        title: title,
+                        description: description || 'No description provided',
+                        category: category,
+                        imageUrl: fileObj.dataUrl,
+                        author: 'Anonymous User',
+                        likes: 0,
+                        liked: false,
+                        uploadDate: new Date().toISOString()
+                    };
+
+                    allPhotos.unshift(photo);
+                });
+
+                savePhotosToStorage();
+                displayRecentPhotos();
+                displayGalleryPhotos();
+                updateStats();
+
+                // Reset form
+                document.getElementById('photoTitle').value = '';
+                document.getElementById('photoDescription').value = '';
+                selectedFiles = [];
+                displayPreview();
+
+                showMessage(`Successfully uploaded ${selectedFiles.length || 'your'} photo(s)! 🎉`, 'success');
+                
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Publish Photo';
+
+                // Scroll to top and switch to gallery after 2 seconds
+                setTimeout(() => {
+                    showPage('gallery');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }, 2000);
+            }, 1500);
+        }
+
+        // Display photos
+        function displayRecentPhotos() {
+            const grid = document.getElementById('recentPhotosGrid');
+            const photos = allPhotos.slice(0, 6); // Show only 6 recent photos
+
+            if (photos.length === 0) {
+                grid.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 60px 20px;">
+                        <i class="fas fa-images" style="font-size: 80px; color: #ccc; margin-bottom: 20px;"></i>
+                        <h3 style="color: var(--gray); font-size: 1.5rem;">No photos yet</h3>
+                        <p style="color: var(--gray); margin-top: 10px;">Be the first to upload!</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = photos.map(photo => createPhotoCard(photo)).join('');
+        }
+
+        function displayGalleryPhotos() {
+            const grid = document.getElementById('galleryGrid');
+            let photos = allPhotos;
+
+            // Apply filter
+            if (currentFilter !== 'all') {
+                photos = photos.filter(p => p.category === currentFilter);
+            }
+
+            // Apply search
+            if (currentSearchTerm) {
+                photos = photos.filter(p => 
+                    p.title.toLowerCase().includes(currentSearchTerm.toLowerCase()) ||
+                    p.description.toLowerCase().includes(currentSearchTerm.toLowerCase()) ||
+                    p.category.toLowerCase().includes(currentSearchTerm.toLowerCase())
+                );
+            }
+
+            if (photos.length === 0) {
+                grid.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 60px 20px;">
+                        <i class="fas fa-search" style="font-size: 80px; color: #ccc; margin-bottom: 20px;"></i>
+                        <h3 style="color: var(--gray); font-size: 1.5rem;">No photos found</h3>
+                        <p style="color: var(--gray); margin-top: 10px;">Try a different search or filter</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = photos.map(photo => createPhotoCard(photo)).join('');
+        }
+
+        // Create photo card HTML
+        function createPhotoCard(photo) {
+            return `
+                <div class="photo-card">
+                    <img src="${photo.imageUrl}" alt="${photo.title}">
+                    <div class="photo-info">
+                        <div class="photo-title">${photo.title}</div>
+                        <div class="photo-description">${photo.description}</div>
+                        <div class="photo-meta">
+                            <div class="likes ${photo.liked ? 'liked' : ''}" onclick="toggleLike('${photo.id}')">
+                                <i class="fas fa-heart"></i>
+                                <span>${photo.likes}</span>
+                            </div>
+                            <div class="author">
+                                <i class="fas fa-user-circle"></i>
+                                <span>${photo.author}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Toggle like
+        function toggleLike(photoId) {
+            const photo = allPhotos.find(p => p.id == photoId);
+            if (photo) {
+                photo.liked = !photo.liked;
+                photo.likes += photo.liked ? 1 : -1;
+                savePhotosToStorage();
+                displayRecentPhotos();
+                displayGalleryPhotos();
+                updateStats();
+            }
+        }
+
+        // Filter photos by category
+        function filterPhotos(category) {
+            currentFilter = category;
+            
+            // Update active button
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            displayGalleryPhotos();
+        }
+
+        // Search photos
+        function searchPhotos() {
+            const term = document.getElementById('homeSearch').value;
+            currentSearchTerm = term;
+            showPage('gallery');
+            document.getElementById('gallerySearch').value = term;
+            displayGalleryPhotos();
+        }
+
+        function searchGallery() {
+            currentSearchTerm = document.getElementById('gallerySearch').value;
+            displayGalleryPhotos();
+        }
+
+        // Update statistics
+        function updateStats() {
+            const totalLikes = allPhotos.reduce((sum, photo) => sum + photo.likes, 0);
+            const today = new Date().toDateString();
+            const todayPhotos = allPhotos.filter(p => new Date(p.uploadDate).toDateString() === today).length;
+
+            document.getElementById('totalPhotos').textContent = allPhotos.length;
+            document.getElementById('totalLikes').textContent = totalLikes.toLocaleString();
+            document.getElementById('todayUploads').textContent = todayPhotos;
+        }
+
+        // Show message
+        function showMessage(message, type) {
+            const msgDiv = document.getElementById('uploadMessage');
+            msgDiv.className = type === 'success' ? 'success-msg' : 'error-msg';
+            msgDiv.innerHTML = `<i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i> ${message}`;
+            
+            setTimeout(() => {
+                msgDiv.innerHTML = '';
+                msgDiv.className = '';
+            }, 5000);
+        }
+
+        // Page navigation
+        function showPage(pageName) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.add('hidden');
+            });
+
+            // Show selected page
+            document.getElementById(pageName).classList.remove('hidden');
+
+            // Update active nav link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.classList.remove('active');
+            });
+            document.getElementById('nav' + pageName.charAt(0).toUpperCase() + pageName.slice(1)).classList.add('active');
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // Refresh gallery if navigating to it
+            if (pageName === 'gallery') {
+                displayGalleryPhotos();
+            }
+        }
+
+        // Storage functions
+        function savePhotosToStorage() {
+            localStorage.setItem('photoHubPhotos', JSON.stringify(allPhotos));
+        }
+
+        function loadPhotosFromStorage() {
+            const stored = localStorage.getItem('photoHubPhotos');
+            if (stored) {
+                allPhotos = JSON.parse(stored);
+            }
+        }
+
+        // Load more photos (placeholder)
+        function loadMorePhotos() {
+            showMessage('All photos loaded!', 'success');
+        }
+    </script>
+</body>
+</html>
